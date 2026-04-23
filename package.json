@@ -1,0 +1,13 @@
+{
+  "name": "piperunner",
+  "version": "1.2.0",
+  "description": "Lightweight async middleware pipeline executor for Node.js event processing",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/pipeline.test.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
